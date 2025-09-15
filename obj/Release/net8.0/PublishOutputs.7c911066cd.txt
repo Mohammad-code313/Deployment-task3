@@ -1,0 +1,13 @@
+D:\dp3\WinDotnetMinimal\publish\WinDotnetMinimal.exe
+D:\dp3\WinDotnetMinimal\publish\publish\web.config
+D:\dp3\WinDotnetMinimal\publish\appsettings.Development.json
+D:\dp3\WinDotnetMinimal\publish\appsettings.json
+D:\dp3\WinDotnetMinimal\publish\publish\appsettings.Development.json
+D:\dp3\WinDotnetMinimal\publish\publish\appsettings.json
+D:\dp3\WinDotnetMinimal\publish\publish\WinDotnetMinimal.deps.json
+D:\dp3\WinDotnetMinimal\publish\publish\WinDotnetMinimal.runtimeconfig.json
+D:\dp3\WinDotnetMinimal\publish\publish\WinDotnetMinimal.staticwebassets.endpoints.json
+D:\dp3\WinDotnetMinimal\publish\WinDotnetMinimal.dll
+D:\dp3\WinDotnetMinimal\publish\WinDotnetMinimal.deps.json
+D:\dp3\WinDotnetMinimal\publish\WinDotnetMinimal.runtimeconfig.json
+D:\dp3\WinDotnetMinimal\publish\WinDotnetMinimal.pdb
